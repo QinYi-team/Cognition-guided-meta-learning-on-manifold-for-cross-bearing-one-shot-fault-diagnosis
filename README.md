@@ -38,14 +38,15 @@ CGML 包含三个关键组件（no formulas here, details in the paper）：
 
 # 📂 仓库结构 | Repository Structure
 
-```
+```text
 CGML/
-├── Proposed.py          # CGML main implementation (model, train, fast_adapt)
-├── model.py             # Feature extractor (Net4CNN)
-├── data.py              # Dataset loading and Meta_Dataset (train / validation)
-├── main.py              # Entry script
-└── README.md
-```
+├── Data/                # 数据集目录 / Dataset directory
+├── Proposed.py          # CGML 核心实现（模型、训练与内循环适应）/ CGML main implementation (model, train, fast_adapt)
+├── data.py              # 数据加载与 Meta_Dataset（train / validation）/ Dataset loading and Meta_Dataset (train / validation)
+├── model.py             # 特征提取器 / Feature extractor
+├── path.py              # 路径与运行配置 / Path and runtime configuration
+└── README.md            # 项目说明文档 / Project documentation
+
 ---
 
 # ⚙️ 环境依赖 | Requirements
